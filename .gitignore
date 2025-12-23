@@ -1,5 +1,5 @@
 node_modules/*
 .env
 .dockerignore
-chatbot-api-json
+chatbot-api.json
 
