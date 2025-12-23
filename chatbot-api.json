@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "genuine-haiku-437309-v3",
+  "private_key_id": "3bd6cb4c9401a3a3936351d9d99d51d30baa0c63",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCshVViKB3kyKUw\nbdrqkQiIna32bILQPPABFxIdcrZ5WldW9DNnQCyB0NRWgPP9HDfMYFuTZnQURuCo\nLwywipPbuOG+/RfEtZqc6uG4aoyRcgNbAsMydCMUiINdFZhQf+F6KEQHtLU0TIO7\nJgnqvh3okp+INyz/IZZjPECbmAgl7+dnLV2fV/Cyio5nlcKWJ0eCv4IRIJBMXqM+\nmtT+0ptTcQgWC4J7iyg173ty+rWtOmTh3uaqfxcUgljJE6wSzm+KMzOYDFch6awv\nUtXksocd0pLuy+bsgGtxWHm8KaH/Tfh63I7xeuDVsdxtBpmDMT6R/KHr7yJhkRQf\ntcL0+fbfAgMBAAECggEAExd0QfcHi9xqb2gQzFl9dMTiTf1nIo1D0BMSBaE+sUI+\nnRhMIfZ3lmwaO3JszctUH3FgYPj7Co1naiU+xcCoKS4WCVEv0qx4LjpN/V8JLEVO\nOsGdAVXZ1flfdCsiHnJwbNjM4n9seBupjkng2hHs9GJZdjUI7Tj10AiIa8+Qw0XR\nEBGJ5ZhDVd1ubcXaTGzHMbX2AafKJxWXxAlqbTH0isk4rqw56q+OuPxwnE8YuNjN\naylwfG2DgjOR45pAwS29D+VA/7hggr1ZURifJIwwM/DaEP3JLfiQ3LBKCE1xGMIm\nvVJ3J6eIugj8T81P/weNr566sP4Z+NVVagDwEpLPlQKBgQDjlxb3FrrOO9K48ywo\nzKCP51K8+DUyEKB2fM4tYXLHKOvTT9WF7IEKkNGtwxCsCE3py793YEBSQwpa8Zuf\n5QiELOXY1tiaUwZFtPsXnKgF5v4mePULQxrhhK3RDtSH5Q3n42QZxqbEQCbqVSMw\ngGvTHiO/xWCO4Yu+mNurygL4dQKBgQDCDnAqPVo6ugo6Hi/QqoObVWxSLhZ92Oq+\neyBHBHL8wB9Rr+xeep7UinpsJkeBkl+qwgMjVUIbU5M0CTL02WAcaBMZPgDPz+Y0\nWz9Kdk4lFNXw9SE1JrJM8BpVoog3n1VQe3jLOFLNDg+Vfv1qF86f/NwsO9BR/S1o\nC+DY788ngwKBgQDVUF30BdfdSPD+7N0s+G5dsqE4ASRK4o6jv+K3YijkRpSSoLcv\nKTbhok8FIFnWBIqSYaf5ybs/3xorl10YBuFukW51SRoHu12bpD/cJ7bMoW8AvEpg\n3eqqCWOpGM9W9/eKqvS9vBW+x6ox5M5wvU1SuWMkcWlJQllqsXbjkxopqQKBgQCX\npg7Tg5SSljZNyq9VIxur9SqsYiXjfPOdnbzQotJ1YHJZNODDyJF8ySb4g0WYJVor\nqGgpYYRCtKIxpQq0O3eXW2GpdUHPJMnimngwaZmR8uFp5zZnQfFOnMgHqfdHeHWE\naqkwLrjOVDGrg0zobuhjMIii7K9Uk0S7raSuA2HgnwKBgBwmyn68ls5Fzy8xqilO\ns0a+gbMMyTFeeCxWf3wY5ZzLk7UbomnDY61UlGkw6Fux08xJfuYJ/0G67E9Ikw/R\n3YzPkuP/Uek6rF04zFgPxQ1JVGvc99RH2oHZSKY+k0B+EbMxYPHos+9Agbv3QI/e\nL3N/jk1AQLLRJwzWU1OElPO5\n-----END PRIVATE KEY-----\n",
+  "client_email": "dialogflow-bot@genuine-haiku-437309-v3.iam.gserviceaccount.com",
+  "client_id": "109477231530979069788",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/dialogflow-bot%40genuine-haiku-437309-v3.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

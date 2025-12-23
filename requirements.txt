@@ -1,0 +1,29 @@
+to  run this app 
+you need to install node.js
+node --version >>to check it 
+
+here we need api keys as well 
+https://aistudio.google.com/api-keys
+go here and click on create a api key and paste it inside your server.js
+
+for backend you have to run this 
+npm install express cors node-fetch
+npm install express cors dialogflow
+
+and then 
+
+now install 
+npm install @google-cloud/dialogflow
+npm install uuid
+node server.js
+npm install dotenv
+npm install openai
+if anything happen then refer chat of chatgpt of ansari mantasa 
+npm uninstall openai
+npm install groq-sdk
+
+to run the  app in simple 
+npm init -y
+npm install 
+node server.js
+npm start 
